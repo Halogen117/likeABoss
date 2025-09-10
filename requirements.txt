@@ -1,0 +1,12 @@
+black
+dash==2.14.2
+dash-bootstrap-components==1.5.0
+loguru
+openai
+python-dotenv==1.0.0
+SpeechRecognition==3.14.1
+boto3==1.36.22
+pygame==2.6.1
+PyAudio==0.2.14
+SpeechRecognition[whisper-local]
+whisper

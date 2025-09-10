@@ -1,0 +1,2 @@
+this is a temporary local repo for testing
+once the external DB is ready, the app will use the DB
